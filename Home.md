@@ -12,4 +12,4 @@ SDDS:
 6. As final step the priority of evacuation for each building will be computed based on the fire direction, people living in the building, distance from the source and the type of the building.
 7. The results will be a map with all of the buildings where their location with respect to the priority will be visualized with some color and a table stating all the buildings and their priority.
 
-[[<a href="http://de.tinypic.com?ref=3022hz4" target="_blank"><img src="http://i65.tinypic.com/3022hz4.jpg" border="0" alt="Image and video hosting by TinyPic"></a>](http://de.tinypic.com/r/3022hz4/9)
+[<a href="http://de.tinypic.com?ref=3022hz4" target="_blank"><img src="http://i65.tinypic.com/3022hz4.jpg" border="0" alt="Image and video hosting by TinyPic"></a>](http://de.tinypic.com/r/3022hz4/9)
