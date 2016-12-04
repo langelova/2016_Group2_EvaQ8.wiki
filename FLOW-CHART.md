@@ -1,1 +1,1 @@
-![](file:///D:/DELFT/SDSS/FLowchart.jpg)
+![](http://i68.tinypic.com/okzjnk.jpg)
