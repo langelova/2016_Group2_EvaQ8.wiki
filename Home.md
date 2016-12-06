@@ -10,8 +10,3 @@ After evacuating a building the officer has to provide to the central station in
 Another important consideration for the policeman is the possibility to call an ambulance and other first responders if it is needed. This is provided through two buttons on the map, which after activation, sends information to the central station conveying that on this particular location either an ambulance or another police team is needed.
 
 Emergency situations are unpredictable and they develop quickly, which means that it is crucial for every team on the field to have updated information during the whole process. While performing their duties, the policemen cannot track changes in the emergency, which means that the system should inform the team that there has been a change in the priorities so  the buildings can be evacuated. This is enabled by a pop-up message in the system. After clicking “okay” to that message the map and the tables are automatically updated showing the new priorities. 
-
- 
-
-
-[<a href="http://de.tinypic.com?ref=3022hz4" target="_blank"><img src="http://i65.tinypic.com/3022hz4.jpg" border="0" alt="Image and video hosting by TinyPic"></a>](http://de.tinypic.com/r/3022hz4/9)
