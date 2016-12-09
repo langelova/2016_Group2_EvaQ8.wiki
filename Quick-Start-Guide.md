@@ -1,3 +1,4 @@
+**Use case:**
 The police office receives alert for a fire in a supermarket within the region of Rotterdam. The policemen are responsible for evacuating the buildings around the area. The policeman starts QGIS along with the “Evacuate” plugin. On the map the police officer sees the location of the fire, different pins which are representing the buildings with appropriate colors showing their priority. Along with the graphic information the policeman needs to have an overview of the buildings that have to be evacuated. This is provided by the menu next to the map, which shows in tabular format the whole list of building that have to be evacuated along with their priorities. Next to every building the policeman clicks on a button which, activates the routing option of the plugin and computes the shortest route to that building. In order for the policeman to have an overview of how many people are living in the building and on every floor, he can click on the building row and additional menu shows up with the total population and on every floor, the priority of evacuation and the type of the building – residential, store etc.
 
 During the whole operation, it is important for the policeman to know where he is. In order to provide that, the systems has a “location” button on the map, which after activation shows the current location of the officer. The policeman clicks on that button when he arrives at the incident in order to provide information to the dispatcher that he arrived on the location. This information is accumulated and provided to every policeteam - namely how many officers are already there.
@@ -10,5 +11,5 @@ Emergency situations are unpredictable and they develop quickly, which means tha
 
 The last step is when a building is evacuated it gets green in the aplication in order to inform the policeman that this is already done.
 
-
+**Flow Chart**
 ![](http://i68.tinypic.com/okzjnk.jpg)
