@@ -4,7 +4,7 @@ Describe all the features related to user interface and user workflow. It should
 
 ### **User experience workflow**
 
-![](http://i68.tinypic.com/okzjnk.jpg)
+![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/FLowchart.jpg)
 
 ### **Explanation of the GUI concept, using sketches and diagrams**
 
