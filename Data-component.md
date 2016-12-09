@@ -1,1 +1,1 @@
-[<a href="http://de.tinypic.com?ref=nnwfit" target="_blank"><img src="http://i67.tinypic.com/nnwfit.jpg" border="0" alt="Image and video hosting by TinyPic"></a>](http://de.tinypic.com/r/nnwfit/9)
+![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/UML.jpg)
