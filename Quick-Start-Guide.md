@@ -11,5 +11,3 @@ Emergency situations are unpredictable and they develop quickly, which means tha
 
 The last step is when a building is evacuated it gets green in the aplication in order to inform the policeman that this is already done.
 
-# **Flow Chart**
-![](http://i68.tinypic.com/okzjnk.jpg)
