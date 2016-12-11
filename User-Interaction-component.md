@@ -11,3 +11,5 @@ Describe all the features related to user interface and user workflow. It should
 ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/interfacejpg.jpg)
 
 * Screenshots of the actual GUI and application window in its various states, to demonstrate specific features
+
+![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/Interface.PNG)
