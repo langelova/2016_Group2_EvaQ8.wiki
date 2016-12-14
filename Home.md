@@ -2,7 +2,7 @@ This is the home page for your SDSS project.
 
 Include:
 
-* Project title
+* EvaQ8 Plugin
 * Authors names
 * Scenario
 * Implementation platform
