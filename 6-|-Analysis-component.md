@@ -18,10 +18,12 @@ The most critical component at the heart of spatial operations for the EvaQ8 SDS
 
 ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/Priority_Better.JPG)
 
+Analysis Workflow:
+
 In the main window of the graphic user interface, the police officer can also find the priority of the building. Priority, in concept, replicates a cross-section of need-based urgency derived from the direction of the wind (which directs fire sprawl), building type (in order of need: residential, industrial, and commercial), and most importantly the number  of people per building. Being able to visualize priority beside buildings assists the police officer in choosing the building to calculate the shortest route to next. A priority of one represents buildings in greatest need of evacuation while priorities of two and three  represent buildings in lesser need of immediate evacuation.
 
 
-
+[SHOULD WE MENTION ALL BUTTON FUNCTIONALITIES, SUCH AS +1 COMPONENTS HERE?? SOME GROUPS DID IT THAT WAY, OTHERS PLACES THAT INFORMATION IN THE DATA COMPONENT]
 
 
 
