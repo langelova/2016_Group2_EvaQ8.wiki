@@ -12,7 +12,7 @@ other packages and functions used for data analysis (if any)
 
 
 
-
+Analysis Workflow:
 
 The most critical component at the heart of spatial operations for the EvaQ8 SDSS is the shortest path function. This function, triggered by the police  officer selecting a row denoting an individual building and pressing the Start Navigation button on the graphic user interface, initially uses Dijkstra's Algorithm to create a temporary  routes  layer which guides the officer from the nearest police station to the building of interest in need of evacuation. Upon selecting another row denoting a separate building and pressing the Start Navigation button again, Dijkstra's Algorithm is this time used  to guide the police  officer from building to  building.
 
