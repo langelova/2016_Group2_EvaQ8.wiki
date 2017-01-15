@@ -19,7 +19,7 @@ In the event backup is needed, the officer can click the Police button to summon
 In the event an ambulance is needed, the officer can simply click the Ambulance button and an ambulance will be deployed almost immediately. 
 
 
-* Data
+* Data:
 
 The EvaQ8 map canvas relies upon three permanent layers, a temporary layer, and a basemap. 
 
@@ -36,7 +36,16 @@ Basemap - An Openstreetmap  layer containing streetnames and other elements nece
 
 * Analysis
 
-The crux of EvaQ8's analysis lies with the shortest path function.  
+The crux of EvaQ8's analysis lies with determination of shortest paths. Secondary analysis is observable in the incrementation of first responders.
 
-* Visualisation
+Preprocessing took forms such as of priority designations, georeferencing, determination of nearest police stations and  assurance of code-to-map-to-interface interoperability
+
+
+* Visualization
+
+The visualization component is comprised of the map canvas and the graphical user interface. The map  is made  to be easily understood with police  stations which look like police badges, buildings which take on a fire color scheme, and a bright green line guiding officers on the shortest path to the buildings on fire.  
+
+
 * Reporting
+
+The graphical user  interface is specially designed for reporting.  Whether that takes the form of a police  officer reporting their location and count among colleagues, reporting the injured and evacuated, or reporting the need for reinforcements, it's fair to say reporting is at the heart of EvaQ8 operations.
