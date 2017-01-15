@@ -7,3 +7,5 @@ After having evacuated a building the officer has to provide the amount of evacu
 Another important consideration for the policeman is the possibility to call an ambulance and other first responders if it is needed. This is provided through two buttons on the map, which after activation send information to the central station conveying that on this particular location either an ambulance or another police team is needed.
 
 The last step is when a building is evacuated it gets green in the application in order to inform the policeman that this is already done.
+
+![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/FLowchart.jpg)
