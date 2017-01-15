@@ -36,7 +36,7 @@ Basemap - An Openstreetmap  layer containing streetnames and other elements nece
 
 * Analysis
 
-
+The crux of EvaQ8's analysis lies with the shortest path function.  
 
 * Visualisation
 * Reporting
