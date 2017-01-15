@@ -23,12 +23,20 @@ In the event an ambulance is needed, the officer can simply click the Ambulance 
 
 The EvaQ8 map canvas relies upon three permanent layers, a temporary layer, and a basemap. 
 
-Buildings - A layer which contains attributes 
+Buildings - A layer which contains attributes such as latitude and longitude (in Amersfoort / RD New), people, floors, people per floor, nearest police station, distance to nearest police station, and priority (a need-based numeric derived from number of people per building, type of building, and direction of wind)
 
-Roads - Encompass select streets in the city of Rotterdam. This provides the basis for which routes can be drawn upon the grid
+Police Stations - A layer which provides origins where police officers initially disembark on missions to evacuate citizens from burning buildings
 
+Roads - A layer which encompasses select streets in the city of Rotterdam. This provides the basis for which routes can be drawn upon the grid
+
+Routes - A temporary layer which displays shortest routes necessary for police to travel, whether between the police station and a burning building or between burning buildings
+
+Basemap - An Openstreetmap  layer containing streetnames and other elements necessary for geographic context 
 
 
 * Analysis
+
+
+
 * Visualisation
 * Reporting
