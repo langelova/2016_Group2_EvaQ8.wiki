@@ -22,9 +22,9 @@ The main table represents the buildings, which have to be evacuated with the loc
 
 ## Buttons
 
-**Start Navigation** - activates the shortest route function of the plugin. The route is shown on the map.
+**Start Navigation** - activates the shortest route from the nearest police station to the building selected in the main table. Upon selecting another row denoting a separate building and pressing the navigation button again, the shortest path algorithm can be used to guide the police officer from building to building. The routes are shown on the map.
 
-**Send Location** - is used when the policeman is on the location of the building to be evacuated. The officer sends his location to the control centre. The field officer at place is in the main table is updated as well.
+**Send Location** - is used when the policeman is on the location of the building to be evacuated. The officer sends his location to the control centre. The field officer at place in the main table is updated as well.
 
 **Police** -  is used from the policeman to call another police team if needed.
            
