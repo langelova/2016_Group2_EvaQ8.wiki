@@ -29,4 +29,5 @@ Send Location - is used when the policeman is on the location of the building to
 Police - this button is used from the policeman to call another police team if needed
            
 Ambulance - this button sends signal to the control center that more paramedics are needed at the place.
+
 ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/buttons.png)
