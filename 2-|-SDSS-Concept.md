@@ -1,6 +1,6 @@
 ###  Objective:
 
-When fires emerge and engulf buildings, it is vital that emergency responders navigate to places in need in a timely manner. It is also vital that first responders choose the right buildings to navigate to first, based on the ultimate priority, how many lives are at stake. Other priorities such as where fire will move next and how to get there are also critical. While firefighters are busy subduing flames and paramedics are busy treating the burnt, it is the role of policemen to ensure evacuation of buildings in harm's way to protect citizens whose lives are at stake.
+When fires emerge and engulf buildings, it is vital that emergency responders navigate to places in need in a timely manner. It is also vital that first responders choose the right buildings to navigate to first, based on the ultimate priority, how many lives are at stake. Other priorities such as where fire will move next and how to get there are also critical. While firefighters are busy subduing flames and paramedics are busy treating the burnt and barely breathing, it is the role of policemen to ensure evacuation of buildings in harm's way to protect citizens whose lives are at stake.
 
 In today's highly technical era, geospatial technologies can be leveraged to assist those who risks their lives to assist others. Therefore, the designers of the EvaQ8 plugin crafted an interface designed for rapid inter-unit communication with intuitive mapping functionality, because first responders simply don't have the luxury of seconds to spare. 
 
