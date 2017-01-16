@@ -33,7 +33,7 @@ The EvaQ8 map canvas relies upon three permanent layers, a temporary layer, and 
 
 ### Analysis:
 
-The crux of EvaQ8's analysis lies with determination of shortest paths. Secondary analysis is observable in the incrementation of first responders. Preprocessing took forms such as of priority designations, height computations, floor populations, georeferencing, determination of nearest police stations, and  assurance of code-to-map-to-interface interoperability.
+The crux of EvaQ8's analysis lies with determination of shortest paths. Secondary analysis is observable in the incrementation of first responders. Preprocessing took forms such as priority designations, height computations, floor populations, georeferencing, determination of nearest police stations, and  assurance of code-to-map-to-interface interoperability.
 
 
 ### Visualization:
