@@ -1,7 +1,7 @@
 ## Data Model
 
 
-![](https://github.com/langelova/2016_Group2_EvaQ8/blob/4ce95848f9a2c8efd94fcfd619e3adc8561b81bf/UML.jpg)
+![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/uml_final.png)
 
 
 ## Data Input
