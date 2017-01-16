@@ -7,7 +7,7 @@ In today's highly technical era, geospatial technologies can be leveraged to ass
 
 ### User Interaction:
 
-While using the EvaQ8 plugin, the user, a police officer in the line of duty, has many tools at his or her disposal with which to navigate and communicate with fellow first responders. The primary button the officer clicks is called Start Navigation. The officer need not be aware of its underlying code and complexity.  Instead he or she just needs to know the fastest way to drive from the police station nearest to the fire, to the building on fire. From there, should fires spring in other nearby places, policemen must once again know the shortest route to travel between buildings ablaze. EvaQ8 maps the way.
+While using the EvaQ8 plugin, the user, a police officer in the line of duty, has many tools at his or her disposal with which to navigate and communicate with fellow first responders. The primary button the officer clicks is called Start Navigation. It offers option that shows the fastest way to drive from the police station nearest to the fire, to the building on fire. From there, should fires spring in other nearby places, policemen must once again know the shortest route to travel between buildings ablaze. EvaQ8 maps the way.
 
 Upon arriving to the scene of a fire, policemen must notify their fellow officers of his or her location. This can be accomplished by simply clicking EvaQ8's Send Location button.
 
