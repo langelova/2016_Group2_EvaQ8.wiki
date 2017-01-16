@@ -36,4 +36,6 @@ The tab with additional information about the selected building is used to show 
 
 ## Reporting
 
+![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/report.jpg)
+
 The reporting tab in the plugin is used after a completed evacuation of a building. The total population of the building is automatically filled in when a building has been selected in the table. The number of ambulances is updated when a policeman clicks on the button for calling an ambulance. The amount of police officers is accumulated by the number of officers at place, retrieved from the table, and the number of policemen called for help. 
