@@ -5,7 +5,9 @@ QGIS Plugin designed to assist policemen in evacuating buildings during incident
 
 ## Authors 
 Lilia Angelova
+
 Manuela Manolova
+
 Danny Marx
  
 ## Scenario
