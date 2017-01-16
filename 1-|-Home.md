@@ -1,6 +1,6 @@
 # EvaQ8
 
-## What?
+## What is this?
 QGIS Plugin designed to assist policemen in evacuating buildings during incidents.
 
 ## Authors 
