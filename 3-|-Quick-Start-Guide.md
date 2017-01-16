@@ -22,11 +22,11 @@ The main table represents the buildings, which have to be evacuated with the loc
 
 ## Buttons
 
-**Start Navigation ** - activates the shourtest route function of the plugin. The route is shown on the map.
+**Start Navigation** - activates the shourtest route function of the plugin. The route is shown on the map.
 
 **Send Location** - is used when the policeman is on the location of the building to be evacuated. The officer sends his location to the control center. The field officer at place is in the main table is updated as well.
 
-**Police **- this button is used from the policeman to call another police team if needed
+**Police** - this button is used from the policeman to call another police team if needed
            
 **Ambulance** - this button sends signal to the control center that more paramedics are needed at the place.
 
