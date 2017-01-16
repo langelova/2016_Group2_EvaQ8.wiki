@@ -1,10 +1,10 @@
-## Data model
+## Data Model
 
 
 ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/4ce95848f9a2c8efd94fcfd619e3adc8561b81bf/UML.jpg)
 
 
-# **Data input**
+## Data Input
 
 The following layers must be inserted as shapefiles (*.shp) in QGIS:
 * Police stations: Point
@@ -12,9 +12,12 @@ The following layers must be inserted as shapefiles (*.shp) in QGIS:
 * Roads: Polyline
 * Base map: OpenStreetMap 
 
+The police stations were extracted from the places of interest layer (OSM_2016_Rotterdam_POI.shp), which includes also fire stations, supermarkets, restaurants, schools, etc. The original buildings layer (BAG_2016_Rotterdam_buildings.shp) was customised for the purposes of the EvaQ8 SDSS. First, the x, y coordinates and the building type were extracted for each building. Then, the height of the buildings was obtained from the AHN file, which was necessary in order to estimate the number of floors and the total area of the buildings. The total population per building was computed by using the neighbourhoods layer (CBS_2015_Rotterdam_buurt.shp), containing the number of inhabitants per neighbourhood, along with the total area of the buildings. After having obtained the amount of people living in the buildings and the number of floors, the population per floor was computed. Another important parameter for the EvaQ8 SDSS is the priority of the buildings, which is pre-defined by taking into account the wind direction, building type and total number of people per building. 
 
-# **Data output**
+## Data Output
 
-The following files will be created:
+After activating the plugin, the following files will be created:
 * Shortest route: Polyline
 * Report: csv file (*.csv)
+
+The navigation computes the shortest route from a police station to a building, represented as a polyline. In addition, the shortest route can be created from one building to another. After finishing the evacuation of a building, the policemen should send a report to the police station, stating how many people in the building were evacuated and how many of them were injured as well as the number of ambulances and police officers at place. This report will be saved as a csv file, which will be updated after sending the information for each building.
