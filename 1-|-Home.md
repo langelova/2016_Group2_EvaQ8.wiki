@@ -1,6 +1,7 @@
-This is the home page for your SDSS project.
 
-Include:
+
+## What?
+***
 
 * EvaQ8 Plugin
 * Authors names
