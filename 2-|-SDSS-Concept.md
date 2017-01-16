@@ -5,7 +5,7 @@ When fires emerge and engulf buildings, it is vital that emergency responders na
 In today's highly technical era, geospatial technologies can be leveraged to assist those who risks their lives to assist others. Therefore, the designers of the EvaQ8 plugin crafted an interface designed for rapid inter-unit communication with intuitive mapping functionality, because first responders simply don't have the luxury of seconds to spare. 
 
 
-*** User Interaction:**
+### User Interaction:
 
 While using the EvaQ8 plugin, the user, a police officer in the line of duty, has many tools at his or her disposal with which to navigate and communicate with fellow first responders. The primary button the officer clicks is called Start Navigation. The officer need not be aware of its underlying code and complexity.  Instead he or she just needs to know the fastest way to drive from the police station nearest to the fire, to the building on fire. From there, should fires spring in other nearby places, policemen must once again know the shortest route to travel between buildings ablaze. EvaQ8 maps the way.
 
@@ -16,7 +16,7 @@ In the event backup is needed, the officer can click the Police button to summon
 In the event an ambulance is needed, the officer can simply click the Ambulance button and an ambulance will be deployed almost immediately. 
 
 
-*** Data:**
+### Data:
 
 The EvaQ8 map canvas relies upon three permanent layers, a temporary layer, and a basemap. 
 
@@ -31,16 +31,16 @@ Routes - A temporary layer which displays shortest routes necessary for police t
 Basemap - An Openstreetmap  layer containing streetnames and other elements necessary for geographic context. 
 
 
-*** Analysis**
+### Analysis:
 
 The crux of EvaQ8's analysis lies with determination of shortest paths. Secondary analysis is observable in the incrementation of first responders. Preprocessing took forms such as of priority designations, georeferencing, determination of nearest police stations, and  assurance of code-to-map-to-interface interoperability.
 
 
-*** Visualization**
+### Visualization:
 
 The visualization component is comprised of the map canvas and the graphical user interface. The map  is made  to be easily understood with police  stations which look like police badges, buildings which take on a fire color scheme, and a bright green line guiding officers on the shortest path to the buildings on fire.  
 
 
-*** Reporting**
+###  Reporting:
 
 The graphical user  interface is specially designed for reporting.  Whether that takes the form of a police  officer reporting their location and count among colleagues, reporting the injured and evacuated, or reporting the need for reinforcements, it's fair to say reporting is at the heart of EvaQ8 operations.
