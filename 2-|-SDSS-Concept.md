@@ -1,4 +1,4 @@
-*** Objective:**
+* **Objective:**
 
 When fires emerge and engulf buildings, it is vital that emergency responders navigate to places in need in a timely manner. It is also vital that first responders choose the right buildings to navigate to first, based on the ultimate priority, how many lives are at stake. Other priorities such as where fire will move next and how to get there are also critical. While firefighters are busy subduing flames and paramedics are busy treating the burnt, it is the role of policemen to ensure evacuation of buildings in harm's way to protect citizens whose lives are at stake.
 
