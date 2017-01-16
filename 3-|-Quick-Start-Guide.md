@@ -24,18 +24,18 @@ The main table represents buildings which have to be evacuated along with their 
 
 **Start Navigation** activates the shortest route from the nearest police station to the building selected in the main table. Upon selecting another row denoting a separate building and pressing the navigation button again, the shortest path algorithm can be used to guide the police officer from building to building. The routes are shown on the map.
 
-**Send Location** is used when the policeman is on the location of the building to be evacuated. The officer sends his location to the control centre. The field officer at place in the main table is updated as well.
+**Send Location** is used when the policeman is at the location of the building to be evacuated. The officer sends his location to the control center. The field officer at place in the main table is updated as well.
 
-**Police**  is used from the policeman to call another police team if needed.
+**Police**  is used for the policeman to call another members of the police team if needed.
            
-**Ambulance** sends signal to the control centre that more paramedics are needed at the place.
+**Ambulance** sends a signal to the control center that more paramedics are needed at that location.
 
 ## Additional information
 
-The tab with additional information about the selected building is used to show the policemen the total population per building, population per floor, number of floors, and type of the building. 
+This tab contains additional information about the selected building and is used to show policemen the total population per building, population per floor, number of floors, and type of the building. 
 
 ## Reporting
 
 ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/report.jpg)
 
-The reporting tab in the plugin is used after a completed evacuation of a building. The total population of the building is automatically filled in when a building has been selected in the table. The number of ambulances is updated when a policeman clicks on the button for calling an ambulance. The amount of police officers is accumulated by the number of officers at place, retrieved from the table, and the number of policemen called for help. 
+The reporting tab in the plugin is used after complete evacuation of a building. The total population of the building is automatically filled in when a building has been selected in the main table. The number of ambulances is updated when a policeman clicks on the button for calling an ambulance. The amount of police officers are accumulated from the number of officers at place retrieved from the main table and the number of policemen called for help. 
