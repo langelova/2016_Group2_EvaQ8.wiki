@@ -14,4 +14,5 @@ When the plugin is started it automatically loads the sample data and the projec
 The main window of the plugin contains one table, two tabs and four buttons.
 
 
+
 ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/plugin.PNG)
