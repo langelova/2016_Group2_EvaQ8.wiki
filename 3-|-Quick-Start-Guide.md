@@ -22,13 +22,18 @@ The main table represents the buildings, which have to be evacuated with the loc
 
 ## Buttons
 
-**Start Navigation** - activates the shourtest route function of the plugin. The route is shown on the map.
+**Start Navigation** - activates the shortest route function of the plugin. The route is shown on the map.
 
-**Send Location** - is used when the policeman is on the location of the building to be evacuated. The officer sends his location to the control center. The field officer at place is in the main table is updated as well.
+**Send Location** - is used when the policeman is on the location of the building to be evacuated. The officer sends his location to the control centre. The field officer at place is in the main table is updated as well.
 
 **Police** -  is used from the policeman to call another police team if needed.
            
-**Ambulance** - sends signal to the control center that more paramedics are needed at the place.
+**Ambulance** - sends signal to the control centre that more paramedics are needed at the place.
 
+## Additional information
+
+The tab with additional information about the selected building is used to show the policemen the total population per building, population per floor, number of floors, and type of the building. 
 
 ## Reporting
+
+The reporting tab in the plugin is used after a completed evacuation of a building. The total population of the building is automatically filled in when a building has been selected in the table. The number of ambulances is updated when a policeman clicks on the button for calling an ambulance. The amount of police officers is accumulated by the number of officers at place, retrieved from the table, and the number of policemen called for help. 
