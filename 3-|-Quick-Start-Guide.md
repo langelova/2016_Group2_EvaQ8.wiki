@@ -16,7 +16,7 @@ The main window of the plugin contains one table, two tabs, and four buttons.
 
 ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/plugin.PNG)
 
-The main table represents buildings which have to be evacuated along with their locations, priorities and officers at the scene. **In order to activate the functionality of the plugin, a building has to be selected** (row in the main table), then all the buttons are activated along with the additional information.
+The main table represents buildings which have to be evacuated along with their locations, priorities and officers at the scene. **In order to activate the functionality of the plugin, a building has to be selected** (by selecting a row in the main table). Following selection of a row, all buttons are activated along with additional information.
 
 ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/plugin%20selection.PNG)
 
