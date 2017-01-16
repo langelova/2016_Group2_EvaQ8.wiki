@@ -27,6 +27,6 @@ Start Navigation  - activates the shourtest route function of the plugin. The ro
 Send Location - is used when the policeman is on the location of the building to be evacuated. The officer sends his location to the control center. The field officer at place is in the main table is updated as well.
 
 Police - this button is used from the policeman to call another police team if needed
-           ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/buttons.png)
-
+           
 Ambulance - this button sends signal to the control center that more paramedics are needed at the place.
+![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/buttons.png)
