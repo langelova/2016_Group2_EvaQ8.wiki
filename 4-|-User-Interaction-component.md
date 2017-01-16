@@ -1,4 +1,4 @@
-# **Use Case**
+## Use Case
 
 The police office receives alert for a fire in a supermarket within the region of Rotterdam. The policemen are responsible for evacuating the buildings in the surrounding area. The policeman starts QGIS along with the “EvaQ8” plugin. On the map the police officer sees the location of the fire and the buildings represented by different colors based on their priority. Along with the graphic information the policeman needs to have an overview of the buildings that have to be evacuated. This is provided by a menu next to the map, which shows in tabular format the whole list of buildings that have to be evacuated and their priority. The policeman can click a button next to the table, which activates the routing option of the plugin and computes the shortest route to the selected building. In order for the policeman to have an overview of how many people live in the building, an additional menu shows up with information about the total population, population per floor, number of floors and type of the selected building.
 
@@ -10,7 +10,6 @@ Another important consideration for the policeman is the possibility to call an 
 
 The last step is when a building is evacuated it gets green in the application in order to inform the policeman that this is already done.
 
-
-# **User Experience Workflow**
+## User Experience Workflow
 
 ![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/FLowchart.jpg)
