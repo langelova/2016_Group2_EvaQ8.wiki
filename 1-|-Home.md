@@ -3,6 +3,8 @@
 ## What is this?
 A QGIS Plugin designed to assist policemen in evacuating buildings during fire-related incidents.
 
+
+![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/plugin.PNG)
 ## Authors 
 Lilia Angelova
 
