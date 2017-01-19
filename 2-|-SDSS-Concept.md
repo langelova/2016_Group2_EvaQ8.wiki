@@ -38,7 +38,7 @@ The crux of EvaQ8's analysis lies with determination of shortest paths. Secondar
 
 ## Visualization
 
-The visualization component is comprised of the map canvas and the graphical user interface. The map  is made  to be easily understood with police  stations which look like police badges, buildings which take on a fire color scheme, and a bright green line guiding officers on the shortest path to the buildings on fire.  
+The visualization component is comprised of the map canvas and the graphical user interface. The map  is made  to be easily understood with police  stations which look like police badges, buildings which take on a fire color scheme, and a wide line guiding officers on the shortest path to the buildings on fire.  
 
 
 ## Reporting
