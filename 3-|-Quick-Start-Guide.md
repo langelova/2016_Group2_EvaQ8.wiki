@@ -14,7 +14,8 @@ Then the plugin icon will appear on the QGIS bar. Just click it and the plugin i
 When the plugin is started it automatically loads the sample data and the project which you have downloaded with it.
 The main window of the plugin contains one table, two tabs, and four buttons.
 
-![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/plugin.PNG)
+![](https://github.com/langelova/2016_Group2_EvaQ8/blob/master/2016_Group2_/Pics/Sample_150.JPG)
+
 
 The main table represents buildings which have to be evacuated along with their locations, priorities and officers at the scene. **In order to activate the functionality of the plugin, a building has to be selected** (by selecting a row in the main table). Following selection of a row, all buttons are activated along with additional information.
 
