@@ -8,6 +8,6 @@ Police stations are given icons meant to  look like police badges. Buildings are
 
 ## Functions created for data visualisation
 
-Routes appear on the map canvas to ensure proper directions and delete themselves upon creation of a new route. They are depicted using thick, bright green lines to add prominence.   
+Routes appear on the map canvas to ensure proper directions and delete themselves upon creation of a new route. They are depicted using thick lines to add prominence.   
 
 In addition to our primary layers (buildings, roads, and police stations) a basemap is added from Openstreetmap to provide street names for roads and temporary route layers as well as provide broader geographic context.
