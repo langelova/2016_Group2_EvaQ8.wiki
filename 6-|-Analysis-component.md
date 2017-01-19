@@ -1,6 +1,6 @@
 ## Spatial Analysis Algorithm
 
-The most critical component at the heart of spatial operations for the EvaQ8 SDSS is the shortest path function. This function, triggered by the police  officer selecting an individual building and pressing the start navigation button in the plugin, initially uses Dijkstra's Algorithm to create a temporary routes layer which guides the officer from the nearest police station to the building of interest in need of evacuation. Upon selecting another row and pressing start navigation a second time, the temporary routes layer changes path once again, however this time Dijkstra's algorithm guides it from the prior building to the newly selected building in need of evacuation.  
+The most critical component at the heart of spatial operations for the EvaQ8 SDSS is the shortest path function. This function, triggered by the police  officer selecting an individual building and pressing the Start Navigation button in the plugin, initially uses Dijkstra's Algorithm to create a temporary routes layer which guides the officer from the nearest police station to the building of interest in need of evacuation. Upon selecting another row and pressing Start Navigation a second time, the temporary routes layer changes path once again, however this time Dijkstra's algorithm guides it from the prior building to the newly selected building in need of evacuation.  
 
 
 ## Analysis Workflow
