@@ -9,10 +9,10 @@
 The following layers must be inserted as shapefiles (*.shp) in QGIS:
 * Police stations: Point
 * Buildings: Point
-* Roads: Polyline
-* Base map: OpenStreetMap 
+* Road Network: Polyline
+* Basemap: OpenStreetMap 
 
-The police stations were extracted from the places of interest layer (OSM_2016_Rotterdam_POI.shp), which includes also fire stations, supermarkets, restaurants, schools, etc. The original buildings layer (BAG_2016_Rotterdam_buildings.shp) was customised for the purposes of the EvaQ8 SDSS. First, the x, y coordinates and the building type were extracted for each building. Then, the height of the buildings was obtained from the actual height model of the Netherlands (AHN2), which was necessary in order to estimate the number of floors and the total area of the buildings. The total population per building was computed by using the neighbourhoods layer (CBS_2015_Rotterdam_buurt.shp), containing the number of inhabitants per neighbourhood, along with the total area of the buildings. After having obtained the amount of people living in the buildings and the number of floors, the population per floor was computed. Another important parameter for the EvaQ8 SDSS is the priority of the buildings, which is pre-defined by taking into account the wind direction, building type and total number of people per building. 
+The police stations were extracted from the places of interest layer (OSM_2016_Rotterdam_POI.shp), which includes also fire stations, supermarkets, restaurants, schools, etc. The original buildings layer (BAG_2016_Rotterdam_buildings.shp) was customised for the purposes of the EvaQ8 SDSS. First, the x, y coordinates and the building type were extracted for each building. Then, the height of the buildings was obtained from the actual height model of the Netherlands (AHN2), which was necessary in order to estimate the number of floors and the total area of the buildings. The total population per building was computed by using the neighborhoods layer (CBS_2015_Rotterdam_buurt.shp), containing the number of inhabitants per neighborhood, along with the total area of the buildings. After having obtained the amount of people living in the buildings and the number of floors, the population per floor was computed. Another important parameter for the EvaQ8 SDSS is the priority of the buildings, which is pre-defined by taking into account the wind direction, building type and total number of people per building. 
 
 ## Data Output
 
